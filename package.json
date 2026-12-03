@@ -42,20 +42,20 @@
   },
   "homepage": "https://github.com/orangebeard-io/codeceptjs-listener#readme",
   "dependencies": {
-    "@js-joda/core": "^5.6.5",
-    "@orangebeard-io/javascript-client": "^2.0.8",
+    "@js-joda/core": "^6.3.2",
+    "@orangebeard-io/javascript-client": "^2.0.12",
     "mocha": "^11.7.5"
   },
   "devDependencies": {
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.10.9",
+    "@types/node": "^24.19.4",
     "@orangebeard-io/jest-listener": "^2.0.3",
-    "auto-changelog": "2.5.0",
+    "auto-changelog": "2.7.0",
     "cross-env": "^10.1.0",
-    "jest": "^30.2.0",
-    "release-it": "^19.0.5",
-    "rimraf": "^6.0.1",
-    "typescript": "^5.6.3"
+    "jest": "^30.5.2",
+    "release-it": "^21.1.3",
+    "rimraf": "^6.1.4",
+    "typescript": "^6.0.3"
   },
   "directories": {
     "test": "test"
