@@ -25,6 +25,10 @@ jobs:
 
       - run: npm ci
 
+      # The tests run against the built dist/
+      - name: Build for the tests
+        run: npm run build
+
       # Gate the release: nothing is bumped, published or pushed when these fail
       - name: Run tests
         run: npm test
