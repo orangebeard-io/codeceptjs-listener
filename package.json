@@ -13,17 +13,11 @@
   "scripts": {
     "clean": "rimraf dist",
     "build": "npm run clean && tsc -p tsconfig.json",
-    "test": "cross-env ORANGEBEARD_TESTSET=\"CodeceptJS reporter unit test\" jest",
+    "test": "jest",
     "prepublishOnly": "npm run build",
     "get-version": "echo $npm_package_version",
     "update-version": "release-it --ci --no-git --no-npm.publish",
     "create-changelog": "auto-changelog --template changelog-template.hbs --starting-version v$npm_package_version"
-  },
-  "jest": {
-    "reporters": [
-      "default",
-      "@orangebeard-io/jest-listener"
-    ]
   },
   "repository": {
     "type": "git",
@@ -43,15 +37,14 @@
   "homepage": "https://github.com/orangebeard-io/codeceptjs-listener#readme",
   "dependencies": {
     "@js-joda/core": "^6.3.2",
-    "@orangebeard-io/javascript-client": "^2.0.12",
+    "@orangebeard-io/javascript-client": "^2.0.14",
     "mocha": "^11.7.5"
   },
   "devDependencies": {
+    "@orangebeard-io/jest-listener": "^2.0.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^24.19.4",
-    "@orangebeard-io/jest-listener": "^2.0.3",
     "auto-changelog": "2.7.0",
-    "cross-env": "^10.1.0",
     "jest": "^30.5.2",
     "release-it": "^21.1.3",
     "rimraf": "^6.1.4",
